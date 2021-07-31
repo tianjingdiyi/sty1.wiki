@@ -3,3 +3,4 @@
 ## 这是一个普通的测试网站
 
 ### Someone has edited the wiki since you started. Please reload this page and re-apply your changes.
+### github天天报这个错。解决方法：先写着，然后开个新的网页把东西粘上去
